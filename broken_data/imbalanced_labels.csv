@@ -1,0 +1,21 @@
+text,label
+What are your hours?,general
+Need some help,general
+Product information,general
+How does this work?,general
+Can you help me?,general
+General question here,general
+Just wondering about something,general
+Quick question,general
+I have a question,general
+Tell me more,general
+Need info,general
+What is this?,general
+How to use this?,general
+Generic inquiry,general
+I was charged twice,billing
+Payment failed,billing
+App crashes on startup,technical
+Cancel my subscription,cancellation
+Close my account,cancellation
+Unsubscribe please,cancellation
